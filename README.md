@@ -2,21 +2,6 @@
 
 Modern, spacious, responsive developer portfolio & interactive CV hosted on GitHub Pages at `https://ekinyildizw.github.io/`.
 
-## Quick Customization
-
-Open `script.js` and edit the `SITE_CONFIG` object at the top of the file to update your links in one place:
-
-```js
-const SITE_CONFIG = {
-  tudyGamingHub: "https://tudyhub.onrender.com",
-  github: "https://github.com/ekinyildizw",
-  githubLabel: "github.com/ekinyildizw",
-  linkedin: "https://linkedin.com/in/ekinyildizw",
-  linkedinLabel: "linkedin.com/in/ekinyildizw",
-  emailAddress: "ekin.yildiz@example.com",
-};
-```
-
 ## Features
 
 - **Dark / Light Mode Toggle** (default: Dark Anthracite / Midnight Blue, off-white crisp Light Mode, persisted in `localStorage`)
