@@ -1,14 +1,24 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ekin Yıldız — AI Developer &amp; Bilgisayar Programcısı</title>
-  <meta name="description" content="Ekin Yıldız — AI Developer &amp; Bilgisayar Programcısı. Yapay zeka destekli yazılım geliştirme, gerçek zamanlı web uygulamaları, oyun ve sistem geliştirme portföyü ve interaktif CV.">
+  <meta name="description" content="Ekin Yıldız — AI Developer &amp; Bilgisayar Programcısı. Yapay zeka destekli yazılım geliştirme, gerçek zamanlı web uygulamaları, oyun ve sistem geliştirme portföyü.">
   <meta property="og:title" content="Ekin Yıldız — AI Developer &amp; Bilgisayar Programcısı">
   <meta property="og:description" content="Yapay zeka destekli yazılım geliştirme, gerçek zamanlı web uygulamaları, oyun ve sistem geliştirme portföyü ve interaktif CV.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#080c16">
+  <meta name="theme-color" content="#070b14">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("ekin_portfolio_theme");
+        var theme = saved === "light" || saved === "dark" ? saved : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
 
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,37 +27,35 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Ambient Background Layers -->
+  <!-- Subtle Animated Ambient Glow & Dot Matrix Background -->
   <div class="bg-ambient" aria-hidden="true">
     <div class="bg-orb bg-orb-1"></div>
     <div class="bg-orb bg-orb-2"></div>
     <div class="bg-orb bg-orb-3"></div>
-    <div class="bg-grid"></div>
+    <div class="bg-dots"></div>
   </div>
 
-  <!-- Top Scroll Progress Bar -->
+  <!-- Top Scroll Progress Line -->
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
   <!-- Sticky Glass Navigation -->
   <header class="site-header" id="siteHeader">
     <nav class="nav-container" aria-label="Primary Navigation">
-      <a href="#hero" class="brand" aria-label="Ekin Yıldız Ana Sayfa">
+      <a href="#hero" class="brand" aria-label="Ekin Yıldız">
         <span class="brand-mark" aria-hidden="true">EY</span>
         <span class="brand-name">Ekin Yıldız</span>
       </a>
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#about" class="nav-link" data-i18n="nav.about">Hakkımda</a></li>
-        <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Yetenekler</a></li>
         <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Projeler</a></li>
         <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Deneyim</a></li>
-        <li><a href="#education" class="nav-link" data-i18n="nav.education">Eğitim</a></li>
         <li><a href="#contact" class="nav-link" data-i18n="nav.contact">İletişim</a></li>
       </ul>
 
       <div class="nav-actions">
         <a
-          href="[RENDER_LINKIN]"
+          href="https://tudyhub.onrender.com"
           target="_blank"
           rel="noopener noreferrer"
           class="btn-gaming-nav"
@@ -61,7 +69,7 @@
             <line x1="18" y1="11" x2="18.01" y2="11"></line>
             <rect x="2" y="6" width="20" height="12" rx="6"></rect>
           </svg>
-          <span data-i18n="nav.gamingBtn">Oyunlarım / Tudy Gaming Hub</span>
+          <span data-i18n="nav.gamingBtn">Tudy Gaming Hub</span>
         </a>
 
         <button
@@ -74,6 +82,31 @@
           <span class="lang-option is-active" data-lang-label="tr">TR</span>
           <span class="lang-divider" aria-hidden="true">/</span>
           <span class="lang-option" data-lang-label="en">EN</span>
+        </button>
+
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Temayı değiştir"
+          title="Koyu / Açık Tema"
+        >
+          <!-- Sun Icon (shown in Dark Mode to switch to Light) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <!-- Moon Icon (shown in Light Mode to switch to Dark) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
         </button>
 
         <button
@@ -95,20 +128,18 @@
     <div class="mobile-menu" id="mobileMenu" hidden>
       <div class="mobile-menu-inner">
         <a href="#about" class="mobile-link" data-i18n="nav.about">Hakkımda</a>
-        <a href="#skills" class="mobile-link" data-i18n="nav.skills">Yetenekler</a>
         <a href="#projects" class="mobile-link" data-i18n="nav.projects">Projeler</a>
         <a href="#experience" class="mobile-link" data-i18n="nav.experience">Deneyim</a>
-        <a href="#education" class="mobile-link" data-i18n="nav.education">Eğitim</a>
         <a href="#contact" class="mobile-link" data-i18n="nav.contact">İletişim</a>
         <a
-          href="[RENDER_LINKIN]"
+          href="https://tudyhub.onrender.com"
           target="_blank"
           rel="noopener noreferrer"
           class="btn btn-gaming mobile-gaming-cta"
           data-config-link="tudyGamingHub"
         >
           <span class="live-dot" aria-hidden="true"></span>
-          <span data-i18n="nav.gamingBtn">Oyunlarım / Tudy Gaming Hub</span>
+          <span data-i18n="nav.gamingBtn">Tudy Gaming Hub</span>
         </a>
       </div>
     </div>
@@ -121,7 +152,7 @@
         <div class="hero-content reveal">
           <div class="status-pill">
             <span class="status-pulse" aria-hidden="true"></span>
-            <span data-i18n="hero.status">İnteraktif Portföy &amp; CV · Yeni Projelere Açık</span>
+            <span data-i18n="hero.status">Yeni projelere ve iş birliklerine açık</span>
           </div>
 
           <h1 class="hero-title">
@@ -130,9 +161,8 @@
           </h1>
 
           <p class="hero-summary" data-i18n="hero.summary">
-            Yapay zeka destekli yazılım geliştirme, gerçek zamanlı çok oyunculu web uygulamaları,
-            oyun mekanikleri ve sistem mimarileri üzerine çalışan geliştirici. Fikirleri hızlı,
-            ölçeklenebilir ve etkileşimli dijital deneyimlere dönüştürüyorum.
+            Yapay zeka destekli yazılım geliştirme, gerçek zamanlı web uygulamaları,
+            oyun mekanikleri ve sistem mimarileri üzerine çalışıyorum.
           </p>
 
           <div class="hero-cta-group">
@@ -145,7 +175,7 @@
             </a>
 
             <a
-              href="[RENDER_LINKIN]"
+              href="https://tudyhub.onrender.com"
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn-gaming"
@@ -156,36 +186,10 @@
               </svg>
               <span data-i18n="hero.ctaGaming">Tudy Gaming Hub'da Oyna</span>
             </a>
-
-            <button type="button" class="btn btn-ghost" id="printCvBtn">
-              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M6 9V2h12v7"></path>
-                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
-                <rect x="6" y="14" width="12" height="8"></rect>
-              </svg>
-              <span data-i18n="hero.ctaPrint">CV Yazdır / PDF</span>
-            </button>
-          </div>
-
-          <div class="hero-highlights">
-            <div class="highlight-item">
-              <span class="highlight-value">AI-First</span>
-              <span class="highlight-label" data-i18n="hero.stat1">Yazılım Geliştirme</span>
-            </div>
-            <div class="highlight-divider" aria-hidden="true"></div>
-            <div class="highlight-item">
-              <span class="highlight-value">Real-Time</span>
-              <span class="highlight-label" data-i18n="hero.stat2">Web &amp; Çok Oyunculu</span>
-            </div>
-            <div class="highlight-divider" aria-hidden="true"></div>
-            <div class="highlight-item">
-              <span class="highlight-value">B2 EN</span>
-              <span class="highlight-label" data-i18n="hero.stat3">Upper Intermediate</span>
-            </div>
           </div>
         </div>
 
-        <!-- Interactive Glass Developer Profile Card -->
+        <!-- Streamlined Glass Profile Card -->
         <aside class="hero-card-wrap reveal" style="--delay: 120ms">
           <div class="glass-card profile-card spotlight-card">
             <div class="profile-card-top">
@@ -194,37 +198,32 @@
                   src="img/ekopp1.jpg"
                   alt="Ekin Yıldız profil fotoğrafı"
                   class="profile-avatar"
-                  width="112"
-                  height="112"
+                  width="96"
+                  height="96"
                   loading="eager"
                 >
-                <span class="avatar-status" title="Active" aria-hidden="true"></span>
+                <span class="avatar-status" aria-hidden="true"></span>
               </div>
               <div class="profile-identity">
-                <span class="mono-tag">developer.profile</span>
                 <h2 class="profile-name">Ekin Yıldız</h2>
                 <p class="profile-handle">@ekinyildizw</p>
               </div>
             </div>
 
-            <div class="profile-meta-list">
+            <dl class="profile-meta-list">
               <div class="profile-meta-row">
-                <span class="meta-key" data-i18n="card.roleKey">Rol</span>
-                <span class="meta-val" data-i18n="card.roleVal">AI Developer</span>
+                <dt class="meta-key" data-i18n="card.roleKey">Rol</dt>
+                <dd class="meta-val" data-i18n="card.roleVal">AI Developer</dd>
               </div>
               <div class="profile-meta-row">
-                <span class="meta-key" data-i18n="card.eduKey">Eğitim</span>
-                <span class="meta-val" data-i18n="card.eduVal">ISUBÜ · Bilgisayar Prog.</span>
+                <dt class="meta-key" data-i18n="card.eduKey">Eğitim</dt>
+                <dd class="meta-val" data-i18n="card.eduVal">ISUBÜ · Bilgisayar Programcılığı</dd>
               </div>
               <div class="profile-meta-row">
-                <span class="meta-key" data-i18n="card.langKey">Dil</span>
-                <span class="meta-val" data-i18n="card.langVal">Türkçe · İngilizce (B2)</span>
+                <dt class="meta-key" data-i18n="card.langKey">Dil</dt>
+                <dd class="meta-val" data-i18n="card.langVal">İngilizce (B2) · Türkçe</dd>
               </div>
-              <div class="profile-meta-row">
-                <span class="meta-key" data-i18n="card.focusKey">Odak</span>
-                <span class="meta-val" data-i18n="card.focusVal">AI · Web · Oyun · Sistem</span>
-              </div>
-            </div>
+            </dl>
 
             <div class="profile-card-footer">
               <a
@@ -255,11 +254,7 @@
                 <span>LinkedIn</span>
               </a>
 
-              <a
-                href="#contact"
-                class="icon-pill"
-                aria-label="İletişim"
-              >
+              <a href="#contact" class="icon-pill">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                   <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
@@ -272,187 +267,151 @@
       </div>
     </section>
 
-    <!-- 2. ABOUT & LANGUAGES -->
+    <!-- 2. ABOUT & SKILLS -->
     <section class="section" id="about">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-eyebrow" data-i18n="about.eyebrow">01 / HAKKIMDA</span>
-          <h2 class="section-title" data-i18n="about.title">Hakkımda &amp; Dil Yetkinliği</h2>
+          <span class="section-eyebrow" data-i18n="about.eyebrow">01 · HAKKIMDA</span>
+          <h2 class="section-title" data-i18n="about.title">Hakkımda &amp; Yetenekler</h2>
         </div>
 
         <div class="about-grid">
           <article class="glass-card about-card spotlight-card reveal">
-            <h3 class="card-heading" data-i18n="about.bioTitle">Yazılım, Oyun ve Sistem Odaklı Yaklaşım</h3>
-            <p class="card-text" data-i18n="about.bioP1">
-              Isparta Uygulamalı Bilimler Üniversitesi Bilgisayar Programcılığı öğrencisi ve
-              AI Developer olarak modern yapay zeka araçlarını yazılım geliştirme süreçlerine entegre ediyorum.
-              Gerçek zamanlı çok oyunculu web uygulamaları, özel Java sunucu eklentileri ve Godot Engine
-              tabanlı 3D oyun sistemleri geliştiriyorum.
-            </p>
-            <p class="card-text" data-i18n="about.bioP2">
-              Geçmişteki donanım teknisyenliği deneyimim sistemleri temel seviyede anlama yetkinliği
-              kazandırırken, uluslararası otel operasyonlarındaki resepsiyon deneyimim güçlü iletişim,
-              hızlı çözüm üretme ve ekip koordinasyonu becerilerimi pekiştirdi.
+            <h3 class="card-heading" data-i18n="about.bioTitle">Yazılım, Oyun ve Sistem Odaklı Geliştirme</h3>
+            <p class="card-text" data-i18n="about.bioText">
+              Isparta Uygulamalı Bilimler Üniversitesi Bilgisayar Programcılığı öğrencisi ve AI Developer olarak,
+              modern yapay zeka araçlarıyla hızlı ve ölçeklenebilir ürünler geliştiriyorum. Donanım teknisyenliği
+              geçmişim sistemleri derinlemesine anlamamı sağlarken, uluslararası otel operasyonlarındaki deneyimim
+              güçlü iletişim ve çözüm odaklı çalışma pratiği kazandırdı.
             </p>
           </article>
 
-          <aside class="glass-card language-card spotlight-card reveal" style="--delay: 100ms">
-            <div class="lang-card-header">
-              <div class="icon-badge icon-badge-sky" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <line x1="2" y1="12" x2="22" y2="12"></line>
-                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-                </svg>
-              </div>
-              <div>
-                <h3 class="card-heading" data-i18n="about.langTitle">Yabancı Dil</h3>
-                <p class="card-subtext" data-i18n="about.langSubtitle">Aktif sözlü ve yazılı iletişim</p>
-              </div>
+          <aside class="glass-card language-card spotlight-card reveal" style="--delay: 80ms">
+            <div class="lang-head">
+              <h3 class="card-heading" data-i18n="about.langTitle">Yabancı Dil</h3>
+              <span class="level-badge">B2 · Upper Intermediate</span>
             </div>
-
-            <div class="language-item">
-              <div class="language-row">
-                <span class="language-name" data-i18n="about.enName">İngilizce</span>
-                <span class="level-badge">B2 · Upper Intermediate</span>
-              </div>
-              <div class="cefr-bar" aria-label="B2 Upper Intermediate">
-                <span class="cefr-seg is-filled">A1</span>
-                <span class="cefr-seg is-filled">A2</span>
-                <span class="cefr-seg is-filled">B1</span>
-                <span class="cefr-seg is-filled is-current">B2</span>
-                <span class="cefr-seg">C1</span>
-                <span class="cefr-seg">C2</span>
-              </div>
-              <p class="language-note" data-i18n="about.enNote">
-                Teknik dokümantasyon okuma, global geliştirici topluluklarıyla iletişim ve uluslararası misafir ilişkileri deneyimi.
-              </p>
+            <p class="language-primary" data-i18n="about.enName">İngilizce</p>
+            <div class="cefr-bar" aria-label="B2 Upper Intermediate">
+              <span class="cefr-seg is-filled">A1</span>
+              <span class="cefr-seg is-filled">A2</span>
+              <span class="cefr-seg is-filled">B1</span>
+              <span class="cefr-seg is-current">B2</span>
+              <span class="cefr-seg">C1</span>
+              <span class="cefr-seg">C2</span>
             </div>
-
-            <div class="language-item language-item-compact">
-              <div class="language-row">
-                <span class="language-name" data-i18n="about.trName">Türkçe</span>
-                <span class="level-badge level-badge-muted" data-i18n="about.trLevel">Anadil</span>
-              </div>
-            </div>
+            <p class="language-note" data-i18n="about.enNote">
+              Teknik dokümantasyon, geliştirici toplulukları ve uluslararası iletişimde aktif kullanım.
+            </p>
           </aside>
         </div>
-      </div>
-    </section>
 
-    <!-- 2B. TECHNICAL SKILLS -->
-    <section class="section section-compact" id="skills">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow" data-i18n="skills.eyebrow">02 / YETENEKLER</span>
-          <h2 class="section-title" data-i18n="skills.title">Teknik Yetenekler &amp; Araçlar</h2>
-          <p class="section-desc" data-i18n="skills.desc">
-            Yapay zeka destekli modern iş akışlarından gerçek zamanlı web ve oyun sistemlerine kadar aktif kullandığım teknolojiler.
-          </p>
-        </div>
+        <!-- Clean Technical Skills Grid -->
+        <div class="skills-block reveal" style="--delay: 120ms">
+          <h3 class="sub-heading" data-i18n="skills.heading">Teknik Yetenekler</h3>
+          <div class="skills-grid">
+            <div class="glass-card skill-chip spotlight-card">
+              <span class="skill-icon icon-sky" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </span>
+              <div>
+                <h4 class="skill-name" data-i18n="skills.aiTitle">Yapay Zeka &amp; AI Destekli Geliştirme</h4>
+                <p class="skill-sub" data-i18n="skills.aiSub">AI iş akışları &amp; hızlı prototipleme</p>
+              </div>
+            </div>
 
-        <div class="skills-grid">
-          <div class="glass-card skill-card spotlight-card reveal">
-            <div class="skill-icon icon-badge-sky" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
-                <circle cx="12" cy="12" r="3"/>
-              </svg>
+            <div class="glass-card skill-chip spotlight-card">
+              <span class="skill-icon icon-indigo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                  <line x1="14" y1="4" x2="10" y2="20"></line>
+                </svg>
+              </span>
+              <div>
+                <h4 class="skill-name">Java</h4>
+                <p class="skill-sub" data-i18n="skills.javaSub">Paper API &amp; modüler eklentiler</p>
+              </div>
             </div>
-            <div class="skill-body">
-              <h3 class="skill-name" data-i18n="skills.aiTitle">Yapay Zeka Araçları &amp; AI Destekli Geliştirme</h3>
-              <p class="skill-detail" data-i18n="skills.aiDesc">Prompt mühendisliği, AI iş akışları, hızlı prototipleme ve kod otomasyonu</p>
-            </div>
-          </div>
 
-          <div class="glass-card skill-card spotlight-card reveal" style="--delay: 50ms">
-            <div class="skill-icon icon-badge-indigo" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
-                <line x1="14" y1="4" x2="10" y2="20"></line>
-              </svg>
+            <div class="glass-card skill-chip spotlight-card">
+              <span class="skill-icon icon-emerald" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </span>
+              <div>
+                <h4 class="skill-name">Node.js &amp; Socket.io</h4>
+                <p class="skill-sub" data-i18n="skills.nodeSub">Express &amp; gerçek zamanlı sunucular</p>
+              </div>
             </div>
-            <div class="skill-body">
-              <h3 class="skill-name">Java</h3>
-              <p class="skill-detail" data-i18n="skills.javaDesc">Nesne yönelimli programlama, Paper API ve modüler eklenti mimarisi</p>
-            </div>
-          </div>
 
-          <div class="glass-card skill-card spotlight-card reveal" style="--delay: 100ms">
-            <div class="skill-icon icon-badge-emerald" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
-                <path d="M2 17l10 5 10-5"></path>
-                <path d="M2 12l10 5 10-5"></path>
-              </svg>
+            <div class="glass-card skill-chip spotlight-card">
+              <span class="skill-icon icon-sky" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="9" y1="20" x2="9" y2="9"></line>
+                </svg>
+              </span>
+              <div>
+                <h4 class="skill-name">HTML / CSS / JavaScript</h4>
+                <p class="skill-sub" data-i18n="skills.webSub">Responsive &amp; modern arayüzler</p>
+              </div>
             </div>
-            <div class="skill-body">
-              <h3 class="skill-name">Node.js &amp; Socket.io</h3>
-              <p class="skill-detail" data-i18n="skills.nodeDesc">Express sunucuları, WebSocket iletişim protokolleri ve oda bazlı gerçek zamanlı sistemler</p>
-            </div>
-          </div>
 
-          <div class="glass-card skill-card spotlight-card reveal" style="--delay: 150ms">
-            <div class="skill-icon icon-badge-sky" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
-                <line x1="3" y1="9" x2="21" y2="9"></line>
-                <line x1="9" y1="20" x2="9" y2="9"></line>
-              </svg>
+            <div class="glass-card skill-chip spotlight-card">
+              <span class="skill-icon icon-indigo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                  <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                </svg>
+              </span>
+              <div>
+                <h4 class="skill-name">Godot Engine</h4>
+                <p class="skill-sub" data-i18n="skills.godotSub">3D FPS &amp; çok oyunculu mekanikler</p>
+              </div>
             </div>
-            <div class="skill-body">
-              <h3 class="skill-name">HTML / CSS / JavaScript</h3>
-              <p class="skill-detail" data-i18n="skills.webDesc">Modern responsive arayüzler, etkileşimli UI tasarımları ve performans odaklı frontend</p>
-            </div>
-          </div>
 
-          <div class="glass-card skill-card spotlight-card reveal" style="--delay: 200ms">
-            <div class="skill-icon icon-badge-indigo" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
-                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
-                <line x1="12" y1="22.08" x2="12" y2="12"></line>
-              </svg>
+            <div class="glass-card skill-chip spotlight-card">
+              <span class="skill-icon icon-emerald" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </span>
+              <div>
+                <h4 class="skill-name">SQLite</h4>
+                <p class="skill-sub" data-i18n="skills.sqlSub">İlişkisel veri &amp; kalıcı depolama</p>
+              </div>
             </div>
-            <div class="skill-body">
-              <h3 class="skill-name">Godot Engine</h3>
-              <p class="skill-detail" data-i18n="skills.godotDesc">3D birinci şahıs mekanikler, çok oyunculu lobi mimarisi ve mini oyun tasarımı</p>
-            </div>
-          </div>
 
-          <div class="glass-card skill-card spotlight-card reveal" style="--delay: 250ms">
-            <div class="skill-icon icon-badge-emerald" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
-                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
-                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
-              </svg>
-            </div>
-            <div class="skill-body">
-              <h3 class="skill-name">SQLite</h3>
-              <p class="skill-detail" data-i18n="skills.sqlDesc">İlişkisel veritabanı tasarımı, kalıcı oyuncu verisi yönetimi ve hafif depolama çözümleri</p>
-            </div>
-          </div>
-
-          <div class="glass-card skill-card skill-card-wide spotlight-card reveal" style="--delay: 300ms">
-            <div class="skill-icon icon-badge-amber" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
-                <rect x="9" y="9" width="6" height="6"></rect>
-                <line x1="9" y1="1" x2="9" y2="4"></line>
-                <line x1="15" y1="1" x2="15" y2="4"></line>
-                <line x1="9" y1="20" x2="9" y2="23"></line>
-                <line x1="15" y1="20" x2="15" y2="23"></line>
-                <line x1="20" y1="9" x2="23" y2="9"></line>
-                <line x1="20" y1="14" x2="23" y2="14"></line>
-                <line x1="1" y1="9" x2="4" y2="9"></line>
-                <line x1="1" y1="14" x2="4" y2="14"></line>
-              </svg>
-            </div>
-            <div class="skill-body">
-              <h3 class="skill-name" data-i18n="skills.hwTitle">Donanım &amp; Sistem Bakımı</h3>
-              <p class="skill-detail" data-i18n="skills.hwDesc">PC donanım kurulumu, bileşen arıza tespiti, performans optimizasyonu ve teknik servis süreçleri</p>
+            <div class="glass-card skill-chip skill-chip-wide spotlight-card">
+              <span class="skill-icon icon-amber" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+              </span>
+              <div>
+                <h4 class="skill-name" data-i18n="skills.hwTitle">Donanım &amp; Sistem Bakımı</h4>
+                <p class="skill-sub" data-i18n="skills.hwSub">PC kurulumu, arıza tespiti ve teknik destek</p>
+              </div>
             </div>
           </div>
         </div>
@@ -463,29 +422,26 @@
     <section class="section" id="projects">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-eyebrow" data-i18n="projects.eyebrow">03 / PROJELER</span>
+          <span class="section-eyebrow" data-i18n="projects.eyebrow">02 · PROJELER</span>
           <h2 class="section-title" data-i18n="projects.title">Öne Çıkan Projeler</h2>
           <p class="section-desc" data-i18n="projects.desc">
-            Gerçek zamanlı web platformlarından oyun sunucu eklentilerine ve 3D çok oyunculu projelere kadar geliştirdiğim çalışmalar.
+            Gerçek zamanlı çok oyunculu web uygulamaları, özel Java sunucu eklentileri ve 3D oyun projeleri.
           </p>
         </div>
 
         <div class="projects-layout">
           <!-- Featured Project 1: Tudy Gaming Hub -->
           <article class="glass-card project-card project-featured spotlight-card reveal">
-            <div class="project-featured-content">
-              <div class="project-badges">
-                <span class="badge badge-live">
-                  <span class="live-dot" aria-hidden="true"></span>
-                  <span data-i18n="projects.p1Badge">Canlı Web Uygulaması</span>
-                </span>
-                <span class="badge badge-subtle">Multiplayer Hub</span>
-              </div>
+            <div class="project-body">
+              <span class="project-status status-live">
+                <span class="live-dot" aria-hidden="true"></span>
+                <span data-i18n="projects.p1Badge">Canlı Web Uygulaması</span>
+              </span>
 
               <h3 class="project-title">Tudy Gaming Hub</h3>
               <p class="project-desc" data-i18n="projects.p1Desc">
                 Node.js, Express ve Socket.io ile geliştirilmiş, oda kodlu gerçek zamanlı çok oyunculu mini oyun platformu.
-                Arkadaşlarınızla anında oda oluşturup tarayıcı üzerinden düşük gecikmeli mini oyunlar oynayabilirsiniz.
+                Tarayıcı üzerinden anında oda kurup arkadaşlarınızla düşük gecikmeli oyunlar oynayın.
               </p>
 
               <ul class="tech-tags" aria-label="Teknolojiler">
@@ -493,12 +449,11 @@
                 <li>Express</li>
                 <li>Socket.io</li>
                 <li>JavaScript</li>
-                <li data-i18n="projects.p1Tag">Oda Kodlu Çok Oyunculu</li>
               </ul>
 
               <div class="project-actions">
                 <a
-                  href="[RENDER_LINKIN]"
+                  href="https://tudyhub.onrender.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="btn btn-gaming"
@@ -516,22 +471,23 @@
                   rel="noopener noreferrer"
                   class="btn btn-ghost"
                 >
-                  <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
-                  </svg>
                   <span data-i18n="projects.sourceCode">Kaynak Kod</span>
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
                 </a>
               </div>
             </div>
 
-            <!-- Decorative Interactive Room Preview UI -->
-            <div class="project-visual" aria-hidden="true">
-              <div class="hub-preview">
-                <div class="hub-preview-bar">
+            <!-- Visual Preview 1: Live Multiplayer Room UI -->
+            <div class="project-visual visual-hub" aria-hidden="true">
+              <div class="preview-window">
+                <div class="preview-bar">
                   <span class="dot dot-r"></span>
                   <span class="dot dot-y"></span>
                   <span class="dot dot-g"></span>
-                  <span class="hub-preview-url">tudy-gaming-hub · ws://live</span>
+                  <span class="preview-url">tudyhub.onrender.com</span>
                 </div>
                 <div class="hub-preview-body">
                   <div class="hub-room-code">
@@ -545,7 +501,7 @@
                   </div>
                   <div class="hub-latency">
                     <span>Socket.io Sync</span>
-                    <span class="latency-val">18 ms</span>
+                    <span class="latency-val">18 ms · LIVE</span>
                   </div>
                 </div>
               </div>
@@ -553,222 +509,253 @@
           </article>
 
           <!-- Project 2: TudyProjects -->
-          <article class="glass-card project-card spotlight-card reveal" style="--delay: 100ms">
-            <div class="project-badges">
-              <span class="badge badge-indigo" data-i18n="projects.p2Badge">Java Sunucu Eklentileri</span>
+          <article class="glass-card project-card spotlight-card reveal" style="--delay: 80ms">
+            <!-- Visual Preview 2: Paper API / SQLite / Custom GUI Banner -->
+            <div class="project-banner banner-minecraft" aria-hidden="true">
+              <div class="banner-top-bar">
+                <span class="banner-chip">Paper API · Java</span>
+                <span class="banner-chip banner-chip-muted">SQLite DB</span>
+              </div>
+              <div class="mc-preview">
+                <div class="mc-gui-grid">
+                  <div class="mc-slot mc-slot-active" title="Home">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                  </div>
+                  <div class="mc-slot mc-slot-accent" title="Friends">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  </div>
+                  <div class="mc-slot"></div>
+                  <div class="mc-slot"></div>
+                  <div class="mc-slot mc-slot-glow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  </div>
+                  <div class="mc-slot"></div>
+                </div>
+                <div class="mc-code-mini">
+                  <span class="code-line"><span class="c-kw">SELECT</span> * <span class="c-kw">FROM</span> homes</span>
+                  <span class="code-line"><span class="c-kw">WHERE</span> uuid = <span class="c-str">?</span>;</span>
+                  <span class="code-line c-ok">✓ Plugin loaded (12ms)</span>
+                </div>
+              </div>
             </div>
 
-            <div class="project-card-icon icon-badge-indigo" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
-              </svg>
-            </div>
+            <div class="project-body">
+              <span class="project-status status-indigo" data-i18n="projects.p2Badge">Minecraft Java Eklentileri</span>
+              <h3 class="project-title" data-i18n="projects.p2Title">TudyProjects – Özel Minecraft Eklentileri</h3>
+              <p class="project-desc" data-i18n="projects.p2Desc">
+                Paper API ve SQLite veritabanı kullanılarak geliştirilen modüler sunucu eklentileri:
+                ev ve arkadaşlık sistemleri ile özel envanter arayüzleri.
+              </p>
 
-            <h3 class="project-title" data-i18n="projects.p2Title">TudyProjects – Özel Minecraft Java Eklentileri</h3>
-            <p class="project-desc" data-i18n="projects.p2Desc">
-              Paper API ve SQLite veritabanı kullanılarak geliştirilen modüler sunucu eklentileri
-              (ev/arkadaşlık sistemleri, özel arayüzler). Yüksek performanslı veri kalıcılığı ve
-              kullanıcı dostu envanter menüleriyle sunucu deneyimini zenginleştirir.
-            </p>
+              <ul class="tech-tags" aria-label="Teknolojiler">
+                <li>Java</li>
+                <li>Paper API</li>
+                <li>SQLite</li>
+              </ul>
 
-            <ul class="tech-tags" aria-label="Teknolojiler">
-              <li>Java</li>
-              <li>Paper API</li>
-              <li>SQLite</li>
-              <li data-i18n="projects.p2Tag">Özel Arayüz (GUI)</li>
-            </ul>
-
-            <div class="project-actions">
-              <a
-                href="https://github.com/ekinyildizw"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-ghost btn-sm"
-                data-config-link="github"
-              >
-                <span data-i18n="projects.viewGithub">GitHub'da İncele</span>
-                <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <line x1="7" y1="17" x2="17" y2="7"></line>
-                  <polyline points="7 7 17 7 17 17"></polyline>
-                </svg>
-              </a>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/ekinyildizw"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-ghost btn-sm"
+                  data-config-link="github"
+                >
+                  <span data-i18n="projects.viewGithub">GitHub'da İncele</span>
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
             </div>
           </article>
 
           <!-- Project 3: 3D Multiplayer Party Game -->
-          <article class="glass-card project-card spotlight-card reveal" style="--delay: 180ms">
-            <div class="project-badges">
-              <span class="badge badge-wip">
-                <span class="wip-dot" aria-hidden="true"></span>
-                <span data-i18n="projects.p3Badge">Geliştirme Aşamasında</span>
-              </span>
-            </div>
-
-            <div class="project-card-icon icon-badge-sky" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
-                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
-                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+          <article class="glass-card project-card spotlight-card reveal" style="--delay: 160ms">
+            <!-- Visual Preview 3: Godot 3D Lobby & Wireframe Viewport Illustration -->
+            <div class="project-banner banner-godot" aria-hidden="true">
+              <div class="banner-top-bar">
+                <span class="banner-chip">Godot 4 · 3D FPS</span>
+                <span class="banner-chip banner-chip-amber">WIP</span>
+              </div>
+              <svg class="godot-scene-svg" viewBox="0 0 360 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Perspective 3D Lobby Floor Grid -->
+                <path d="M20 120 L110 74 L250 74 L340 120 Z" fill="url(#lobbyFloor)" fill-opacity="0.28" stroke="currentColor" stroke-opacity="0.28"/>
+                <line x1="65" y1="97" x2="295" y2="97" stroke="currentColor" stroke-opacity="0.18"/>
+                <line x1="180" y1="74" x2="180" y2="120" stroke="currentColor" stroke-opacity="0.22"/>
+                <line x1="145" y1="74" x2="100" y2="120" stroke="currentColor" stroke-opacity="0.16"/>
+                <line x1="215" y1="74" x2="260" y2="120" stroke="currentColor" stroke-opacity="0.16"/>
+                <!-- Isometric 3D Cubes / Lobby Props -->
+                <g transform="translate(88 46)">
+                  <polygon points="18,0 36,10 18,20 0,10" fill="#38bdf8" fill-opacity="0.5"/>
+                  <polygon points="0,10 18,20 18,40 0,30" fill="#38bdf8" fill-opacity="0.25"/>
+                  <polygon points="36,10 18,20 18,40 36,30" fill="#818cf8" fill-opacity="0.35"/>
+                </g>
+                <g transform="translate(236 42)">
+                  <polygon points="16,0 32,9 16,18 0,9" fill="#a78bfa" fill-opacity="0.55"/>
+                  <polygon points="0,9 16,18 16,36 0,27" fill="#6366f1" fill-opacity="0.3"/>
+                  <polygon points="32,9 16,18 16,36 32,27" fill="#38bdf8" fill-opacity="0.3"/>
+                </g>
+                <!-- Center 3D Wireframe Diamond & FPS Crosshair -->
+                <polygon points="180,22 204,48 180,74 156,48" fill="url(#centerPrism)" fill-opacity="0.28" stroke="#38bdf8" stroke-width="1.5"/>
+                <circle cx="180" cy="48" r="3" fill="#38bdf8"/>
+                <line x1="180" y1="36" x2="180" y2="41" stroke="#f8fafc" stroke-opacity="0.7" stroke-width="1.3"/>
+                <line x1="180" y1="55" x2="180" y2="60" stroke="#f8fafc" stroke-opacity="0.7" stroke-width="1.3"/>
+                <line x1="168" y1="48" x2="173" y2="48" stroke="#f8fafc" stroke-opacity="0.7" stroke-width="1.3"/>
+                <line x1="187" y1="48" x2="192" y2="48" stroke="#f8fafc" stroke-opacity="0.7" stroke-width="1.3"/>
+                <defs>
+                  <linearGradient id="lobbyFloor" x1="180" y1="74" x2="180" y2="120" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#38bdf8"/>
+                    <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+                  </linearGradient>
+                  <linearGradient id="centerPrism" x1="156" y1="22" x2="204" y2="74" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#38bdf8"/>
+                    <stop offset="1" stop-color="#818cf8"/>
+                  </linearGradient>
+                </defs>
               </svg>
             </div>
 
-            <h3 class="project-title" data-i18n="projects.p3Title">3D Multiplayer Parti Oyunu</h3>
-            <p class="project-desc" data-i18n="projects.p3Desc">
-              Godot Engine ile geliştirilen, 3D lobi, rol mekanikleri ve mini oyunlar içeren
-              birinci şahıs çok oyunculu oyun projesi. Akıcı ağ senkronizasyonu ve dinamik
-              parti turu sistemi üzerine inşa edilmektedir.
-            </p>
+            <div class="project-body">
+              <span class="project-status status-wip">
+                <span class="wip-dot" aria-hidden="true"></span>
+                <span data-i18n="projects.p3Badge">Geliştirme Aşamasında</span>
+              </span>
+              <h3 class="project-title" data-i18n="projects.p3Title">3D Multiplayer Parti Oyunu</h3>
+              <p class="project-desc" data-i18n="projects.p3Desc">
+                Godot Engine ile geliştirilen, 3D lobi, rol mekanikleri ve mini oyunlar içeren
+                birinci şahıs çok oyunculu oyun projesi.
+              </p>
 
-            <ul class="tech-tags" aria-label="Teknolojiler">
-              <li>Godot Engine</li>
-              <li>3D FPS</li>
-              <li>Multiplayer</li>
-              <li data-i18n="projects.p3Tag">Rol &amp; Mini Oyunlar</li>
-            </ul>
+              <ul class="tech-tags" aria-label="Teknolojiler">
+                <li>Godot Engine</li>
+                <li>3D FPS</li>
+                <li>Multiplayer</li>
+              </ul>
 
-            <div class="project-actions">
-              <span class="wip-status-text" data-i18n="projects.p3Status">Aktif geliştirme · Yakında</span>
+              <div class="project-actions">
+                <span class="wip-status-text" data-i18n="projects.p3Status">Aktif geliştirme · Yakında</span>
+              </div>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 4. WORK EXPERIENCE TIMELINE -->
+    <!-- 4. EXPERIENCE & EDUCATION -->
     <section class="section" id="experience">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-eyebrow" data-i18n="exp.eyebrow">04 / İŞ DENEYİMİ</span>
-          <h2 class="section-title" data-i18n="exp.title">Kariyer Zaman Çizelgesi</h2>
-          <p class="section-desc" data-i18n="exp.desc">
-            Donanım teknik desteğinden uluslararası misafir operasyonlarına ve yapay zeka destekli yazılım geliştirmeye uzanan yolculuğum.
-          </p>
+          <span class="section-eyebrow" data-i18n="exp.eyebrow">03 · DENEYİM &amp; EĞİTİM</span>
+          <h2 class="section-title" data-i18n="exp.title">İş Deneyimi &amp; Eğitim</h2>
         </div>
 
-        <ol class="timeline">
-          <li class="timeline-item reveal">
-            <div class="timeline-marker is-current" aria-hidden="true"></div>
-            <div class="glass-card timeline-card spotlight-card">
-              <div class="timeline-head">
-                <div>
-                  <h3 class="timeline-role">AI Developer</h3>
-                  <p class="timeline-org" data-i18n="exp.e1Org">Bağımsız / Proje Bazlı Geliştirme</p>
+        <div class="exp-edu-grid">
+          <!-- Work Experience Timeline -->
+          <div class="exp-column">
+            <h3 class="sub-heading reveal" data-i18n="exp.workHeading">İş Deneyimi</h3>
+            <ol class="timeline">
+              <li class="timeline-item reveal">
+                <div class="timeline-marker is-current" aria-hidden="true"></div>
+                <div class="glass-card timeline-card spotlight-card">
+                  <div class="timeline-head">
+                    <div>
+                      <h4 class="timeline-role">AI Developer</h4>
+                      <p class="timeline-org" data-i18n="exp.e1Org">Bağımsız Geliştirme</p>
+                    </div>
+                    <span class="timeline-date is-current" data-i18n="exp.e1Date">Güncel</span>
+                  </div>
+                  <p class="timeline-desc" data-i18n="exp.e1Desc">
+                    Yapay zeka destekli yazılım, gerçek zamanlı web uygulamaları ve oyun projeleri geliştirme.
+                  </p>
                 </div>
-                <span class="timeline-date is-current" data-i18n="exp.e1Date">Güncel</span>
-              </div>
-              <p class="timeline-desc" data-i18n="exp.e1Desc">
-                Yapay zeka destekli yazılım, web ve oyun projeleri geliştirme. Modern AI araçları ile
-                hızlı prototipleme, gerçek zamanlı web platformları (Node.js &amp; Socket.io),
-                Java sunucu eklentileri ve Godot Engine 3D projelerinin uçtan uca geliştirilmesi.
-              </p>
-            </div>
-          </li>
+              </li>
 
-          <li class="timeline-item reveal" style="--delay: 80ms">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="glass-card timeline-card spotlight-card">
-              <div class="timeline-head">
-                <div>
-                  <h3 class="timeline-role">Q Premium Hotel</h3>
-                  <p class="timeline-org" data-i18n="exp.e2Role">Resepsiyonist</p>
+              <li class="timeline-item reveal" style="--delay: 70ms">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="glass-card timeline-card spotlight-card">
+                  <div class="timeline-head">
+                    <div>
+                      <h4 class="timeline-role">Q Premium Hotel</h4>
+                      <p class="timeline-org" data-i18n="exp.e2Role">Resepsiyonist</p>
+                    </div>
+                  </div>
+                  <p class="timeline-desc" data-i18n="exp.e2Desc">
+                    Misafir ilişkileri, ön büro operasyon yönetimi ve uluslararası İngilizce iletişim.
+                  </p>
                 </div>
-                <span class="timeline-date" data-i18n="exp.e2Tag">Operasyon &amp; İletişim</span>
-              </div>
-              <p class="timeline-desc" data-i18n="exp.e2Desc">
-                Misafir ilişkileri, operasyon yönetimi ve İngilizce iletişim. Uluslararası misafirlerle
-                aktif iletişim, giriş-çıkış süreçlerinin koordinasyonu ve yüksek tempolu ön büro operasyonlarının yönetimi.
-              </p>
-            </div>
-          </li>
+              </li>
 
-          <li class="timeline-item reveal" style="--delay: 160ms">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="glass-card timeline-card spotlight-card">
-              <div class="timeline-head">
-                <div>
-                  <h3 class="timeline-role">Blackbox Bilgisayar</h3>
-                  <p class="timeline-org" data-i18n="exp.e3Role">Donanım Teknisyeni</p>
+              <li class="timeline-item reveal" style="--delay: 140ms">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="glass-card timeline-card spotlight-card">
+                  <div class="timeline-head">
+                    <div>
+                      <h4 class="timeline-role">Blackbox Bilgisayar</h4>
+                      <p class="timeline-org" data-i18n="exp.e3Role">Donanım Teknisyeni</p>
+                    </div>
+                  </div>
+                  <p class="timeline-desc" data-i18n="exp.e3Desc">
+                    PC donanım kurulumu, bileşen arıza tespiti ve müşteri teknik desteği.
+                  </p>
                 </div>
-                <span class="timeline-date" data-i18n="exp.e3Tag">Donanım &amp; Teknik Destek</span>
-              </div>
-              <p class="timeline-desc" data-i18n="exp.e3Desc">
-                PC donanım kurulumu, arıza tespiti ve teknik destek. Masaüstü ve dizüstü sistemlerin
-                toplanması, bileşen bazlı arıza analizi, bakım ve müşteri teknik destek süreçlerinin yürütülmesi.
-              </p>
-            </div>
-          </li>
+              </li>
 
-          <li class="timeline-item reveal" style="--delay: 240ms">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="glass-card timeline-card spotlight-card">
-              <div class="timeline-head">
-                <div>
-                  <h3 class="timeline-role">Bilgisayar Hospital</h3>
-                  <p class="timeline-org" data-i18n="exp.e4Role">Stajyer</p>
+              <li class="timeline-item reveal" style="--delay: 210ms">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="glass-card timeline-card spotlight-card">
+                  <div class="timeline-head">
+                    <div>
+                      <h4 class="timeline-role">Bilgisayar Hospital</h4>
+                      <p class="timeline-org" data-i18n="exp.e4Role">Stajyer</p>
+                    </div>
+                  </div>
+                  <p class="timeline-desc" data-i18n="exp.e4Desc">
+                    Teknik servis ve donanım/yazılım destek süreçlerinde uygulamalı deneyim.
+                  </p>
                 </div>
-                <span class="timeline-date" data-i18n="exp.e4Tag">Teknik Servis Stajı</span>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Education Column -->
+          <div class="edu-column" id="education">
+            <h3 class="sub-heading reveal" data-i18n="edu.heading">Eğitim</h3>
+            <article class="glass-card edu-card spotlight-card reveal" style="--delay: 90ms">
+              <div class="edu-top">
+                <div class="edu-icon icon-sky" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                  </svg>
+                </div>
+                <span class="timeline-date is-current">2024 – 2026</span>
               </div>
-              <p class="timeline-desc" data-i18n="exp.e4Desc">
-                Teknik servis ve donanım/yazılım destek süreçleri. İşletim sistemi kurulumu,
-                donanım bakımı, yazılım sorun giderme ve servis iş akışlarında uygulamalı deneyim.
+
+              <h4 class="edu-school" data-i18n="edu.school">Isparta Uygulamalı Bilimler Üniversitesi</h4>
+              <p class="edu-degree" data-i18n="edu.degree">Bilgisayar Programcılığı</p>
+              <p class="edu-desc" data-i18n="edu.desc">
+                Algoritma ve veri yapıları, nesne yönelimli programlama, web teknolojileri ve veritabanı sistemleri odaklı ön lisans eğitimi.
               </p>
-            </div>
-          </li>
-        </ol>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- 5. EDUCATION -->
-    <section class="section section-compact" id="education">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow" data-i18n="edu.eyebrow">05 / EĞİTİM</span>
-          <h2 class="section-title" data-i18n="edu.title">Eğitim Geçmişi</h2>
-        </div>
-
-        <article class="glass-card edu-card spotlight-card reveal">
-          <div class="edu-icon icon-badge-sky" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-            </svg>
-          </div>
-          <div class="edu-content">
-            <div class="edu-top">
-              <div>
-                <h3 class="edu-school" data-i18n="edu.school">Isparta Uygulamalı Bilimler Üniversitesi</h3>
-                <p class="edu-degree" data-i18n="edu.degree">Bilgisayar Programcılığı</p>
-              </div>
-              <span class="timeline-date is-current">2024 – 2026</span>
-            </div>
-            <p class="edu-desc" data-i18n="edu.desc">
-              Algoritma tasarımı, nesne yönelimli programlama, web teknolojileri, veritabanı yönetimi
-              ve modern yazılım mühendisliği temelleri üzerine uygulamalı ön lisans eğitimi.
-            </p>
-            <ul class="tech-tags">
-              <li data-i18n="edu.tag1">Algoritmalar &amp; Veri Yapıları</li>
-              <li data-i18n="edu.tag2">Web Programlama</li>
-              <li data-i18n="edu.tag3">Nesne Yönelimli Programlama</li>
-              <li data-i18n="edu.tag4">Veritabanı Sistemleri</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 6. CONTACT -->
+    <!-- 5. CONTACT -->
     <section class="section" id="contact">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-eyebrow" data-i18n="contact.eyebrow">06 / İLETİŞİM</span>
-          <h2 class="section-title" data-i18n="contact.title">Benimle İletişime Geçin</h2>
+          <span class="section-eyebrow" data-i18n="contact.eyebrow">04 · İLETİŞİM</span>
+          <h2 class="section-title" data-i18n="contact.title">İletişime Geçin</h2>
           <p class="section-desc" data-i18n="contact.desc">
-            Yeni projeler, iş birlikleri veya yazılım fırsatları için aşağıdaki kanallardan ulaşabilirsiniz.
+            Yeni projeler veya iş birlikleri için bana aşağıdaki kanallardan ulaşabilirsiniz.
           </p>
         </div>
 
         <div class="contact-grid">
-          <!-- GitHub Card -->
           <a
             href="https://github.com/ekinyildizw"
             target="_blank"
@@ -776,15 +763,14 @@
             class="glass-card contact-card spotlight-card reveal"
             data-config-link="github"
           >
-            <div class="contact-icon icon-badge-sky" aria-hidden="true">
+            <span class="contact-icon icon-sky" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
               </svg>
-            </div>
+            </span>
             <div class="contact-info">
               <span class="contact-label">GitHub</span>
               <span class="contact-value" data-config-text="githubLabel">github.com/ekinyildizw</span>
-              <span class="contact-sub" data-i18n="contact.githubSub">Projeler &amp; açık kaynak çalışmalar</span>
             </div>
             <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <line x1="7" y1="17" x2="17" y2="7"></line>
@@ -792,7 +778,6 @@
             </svg>
           </a>
 
-          <!-- LinkedIn Card -->
           <a
             href="https://linkedin.com/in/ekinyildizw"
             target="_blank"
@@ -801,15 +786,14 @@
             style="--delay: 80ms"
             data-config-link="linkedin"
           >
-            <div class="contact-icon icon-badge-indigo" aria-hidden="true">
+            <span class="contact-icon icon-indigo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="currentColor">
                 <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
               </svg>
-            </div>
+            </span>
             <div class="contact-info">
               <span class="contact-label">LinkedIn</span>
               <span class="contact-value" data-config-text="linkedinLabel">linkedin.com/in/ekinyildizw</span>
-              <span class="contact-sub" data-i18n="contact.linkedinSub">Profesyonel ağ &amp; kariyer profili</span>
             </div>
             <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <line x1="7" y1="17" x2="17" y2="7"></line>
@@ -817,19 +801,17 @@
             </svg>
           </a>
 
-          <!-- Email Card (Easy to edit placeholder in script.js SITE_CONFIG) -->
           <div class="glass-card contact-card contact-card-email spotlight-card reveal" style="--delay: 160ms">
             <a href="mailto:ekin.yildiz@example.com" class="contact-email-main" data-config-link="emailHref">
-              <div class="contact-icon icon-badge-emerald" aria-hidden="true">
+              <span class="contact-icon icon-emerald" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                   <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
                 </svg>
-              </div>
+              </span>
               <div class="contact-info">
                 <span class="contact-label" data-i18n="contact.emailLabel">E-posta</span>
                 <span class="contact-value" data-config-text="emailAddress">ekin.yildiz@example.com</span>
-                <span class="contact-sub" data-i18n="contact.emailSub">Doğrudan mesaj gönderin</span>
               </div>
             </a>
             <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="E-postayı kopyala">
@@ -857,7 +839,7 @@
 
       <div class="footer-links">
         <a
-          href="[RENDER_LINKIN]"
+          href="https://tudyhub.onrender.com"
           target="_blank"
           rel="noopener noreferrer"
           class="footer-link footer-link-accent"

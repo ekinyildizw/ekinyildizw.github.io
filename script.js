@@ -1,19 +1,16 @@
 /* ==========================================================================
-   SITE CONFIGURATION — Linkleri buradan tek noktadan kolayca güncelleyebilirsiniz
-   (You can easily update all links and placeholders from this single object)
+   SITE CONFIGURATION — Tüm bağlantıları buradan tek noktadan güncelleyebilirsiniz
+   (Edit all links and contact details from this single configuration block)
    ========================================================================== */
 const SITE_CONFIG = {
-  // Tudy Gaming Hub canlı Render adresinizi buraya yapıştırın:
-  tudyGamingHub: "[RENDER_LINKIN]",
+  tudyGamingHub: "https://tudyhub.onrender.com",
 
-  // Sosyal & İletişim Linkleri:
   github: "https://github.com/ekinyildizw",
   githubLabel: "github.com/ekinyildizw",
 
   linkedin: "https://linkedin.com/in/ekinyildizw",
   linkedinLabel: "linkedin.com/in/ekinyildizw",
 
-  // E-posta adresinizi buraya yazın:
   emailAddress: "ekin.yildiz@example.com",
 };
 
@@ -24,135 +21,100 @@ const I18N = {
   tr: {
     pageTitle: "Ekin Yıldız — AI Developer & Bilgisayar Programcısı",
     pageDescription:
-      "Ekin Yıldız — AI Developer & Bilgisayar Programcısı. Yapay zeka destekli yazılım geliştirme, gerçek zamanlı web uygulamaları, oyun ve sistem geliştirme portföyü ve interaktif CV.",
+      "Ekin Yıldız — AI Developer & Bilgisayar Programcısı. Yapay zeka destekli yazılım geliştirme, gerçek zamanlı web uygulamaları, oyun ve sistem geliştirme portföyü.",
+    themeToggleLabel: "Koyu / Açık Temayı Değiştir",
+    menuToggleLabel: "Menüyü aç",
+
     "nav.about": "Hakkımda",
-    "nav.skills": "Yetenekler",
     "nav.projects": "Projeler",
     "nav.experience": "Deneyim",
-    "nav.education": "Eğitim",
     "nav.contact": "İletişim",
-    "nav.gamingBtn": "Oyunlarım / Tudy Gaming Hub",
+    "nav.gamingBtn": "Tudy Gaming Hub",
 
-    "hero.status": "İnteraktif Portföy & CV · Yeni Projelere Açık",
+    "hero.status": "Yeni projelere ve iş birliklerine açık",
     "hero.role": "AI Developer & Bilgisayar Programcısı",
     "hero.summary":
-      "Yapay zeka destekli yazılım geliştirme, gerçek zamanlı çok oyunculu web uygulamaları, oyun mekanikleri ve sistem mimarileri üzerine çalışan geliştirici. Fikirleri hızlı, ölçeklenebilir ve etkileşimli dijital deneyimlere dönüştürüyorum.",
+      "Yapay zeka destekli yazılım geliştirme, gerçek zamanlı web uygulamaları, oyun mekanikleri ve sistem mimarileri üzerine çalışıyorum.",
     "hero.ctaProjects": "Projelerimi İncele",
     "hero.ctaGaming": "Tudy Gaming Hub'da Oyna",
-    "hero.ctaPrint": "CV Yazdır / PDF",
-    "hero.stat1": "Yazılım Geliştirme",
-    "hero.stat2": "Web & Çok Oyunculu",
-    "hero.stat3": "Upper Intermediate",
 
     "card.roleKey": "Rol",
     "card.roleVal": "AI Developer",
     "card.eduKey": "Eğitim",
-    "card.eduVal": "ISUBÜ · Bilgisayar Prog.",
+    "card.eduVal": "ISUBÜ · Bilgisayar Programcılığı",
     "card.langKey": "Dil",
-    "card.langVal": "Türkçe · İngilizce (B2)",
-    "card.focusKey": "Odak",
-    "card.focusVal": "AI · Web · Oyun · Sistem",
+    "card.langVal": "İngilizce (B2) · Türkçe",
     "card.contactBtn": "İletişim",
 
-    "about.eyebrow": "01 / HAKKIMDA",
-    "about.title": "Hakkımda & Dil Yetkinliği",
-    "about.bioTitle": "Yazılım, Oyun ve Sistem Odaklı Yaklaşım",
-    "about.bioP1":
-      "Isparta Uygulamalı Bilimler Üniversitesi Bilgisayar Programcılığı öğrencisi ve AI Developer olarak modern yapay zeka araçlarını yazılım geliştirme süreçlerine entegre ediyorum. Gerçek zamanlı çok oyunculu web uygulamaları, özel Java sunucu eklentileri ve Godot Engine tabanlı 3D oyun sistemleri geliştiriyorum.",
-    "about.bioP2":
-      "Geçmişteki donanım teknisyenliği deneyimim sistemleri temel seviyede anlama yetkinliği kazandırırken, uluslararası otel operasyonlarındaki resepsiyon deneyimim güçlü iletişim, hızlı çözüm üretme ve ekip koordinasyonu becerilerimi pekiştirdi.",
+    "about.eyebrow": "01 · HAKKIMDA",
+    "about.title": "Hakkımda & Yetenekler",
+    "about.bioTitle": "Yazılım, Oyun ve Sistem Odaklı Geliştirme",
+    "about.bioText":
+      "Isparta Uygulamalı Bilimler Üniversitesi Bilgisayar Programcılığı öğrencisi ve AI Developer olarak, modern yapay zeka araçlarıyla hızlı ve ölçeklenebilir ürünler geliştiriyorum. Donanım teknisyenliği geçmişim sistemleri derinlemesine anlamamı sağlarken, uluslararası otel operasyonlarındaki deneyimim güçlü iletişim ve çözüm odaklı çalışma pratiği kazandırdı.",
     "about.langTitle": "Yabancı Dil",
-    "about.langSubtitle": "Aktif sözlü ve yazılı iletişim",
     "about.enName": "İngilizce",
     "about.enNote":
-      "Teknik dokümantasyon okuma, global geliştirici topluluklarıyla iletişim ve uluslararası misafir ilişkileri deneyimi.",
-    "about.trName": "Türkçe",
-    "about.trLevel": "Anadil",
+      "Teknik dokümantasyon, geliştirici toplulukları ve uluslararası iletişimde aktif kullanım.",
 
-    "skills.eyebrow": "02 / YETENEKLER",
-    "skills.title": "Teknik Yetenekler & Araçlar",
-    "skills.desc":
-      "Yapay zeka destekli modern iş akışlarından gerçek zamanlı web ve oyun sistemlerine kadar aktif kullandığım teknolojiler.",
-    "skills.aiTitle": "Yapay Zeka Araçları & AI Destekli Geliştirme",
-    "skills.aiDesc":
-      "Prompt mühendisliği, AI iş akışları, hızlı prototipleme ve kod otomasyonu",
-    "skills.javaDesc":
-      "Nesne yönelimli programlama, Paper API ve modüler eklenti mimarisi",
-    "skills.nodeDesc":
-      "Express sunucuları, WebSocket iletişim protokolleri ve oda bazlı gerçek zamanlı sistemler",
-    "skills.webDesc":
-      "Modern responsive arayüzler, etkileşimli UI tasarımları ve performans odaklı frontend",
-    "skills.godotDesc":
-      "3D birinci şahıs mekanikler, çok oyunculu lobi mimarisi ve mini oyun tasarımı",
-    "skills.sqlDesc":
-      "İlişkisel veritabanı tasarımı, kalıcı oyuncu verisi yönetimi ve hafif depolama çözümleri",
+    "skills.heading": "Teknik Yetenekler",
+    "skills.aiTitle": "Yapay Zeka & AI Destekli Geliştirme",
+    "skills.aiSub": "AI iş akışları & hızlı prototipleme",
+    "skills.javaSub": "Paper API & modüler eklentiler",
+    "skills.nodeSub": "Express & gerçek zamanlı sunucular",
+    "skills.webSub": "Responsive & modern arayüzler",
+    "skills.godotSub": "3D FPS & çok oyunculu mekanikler",
+    "skills.sqlSub": "İlişkisel veri & kalıcı depolama",
     "skills.hwTitle": "Donanım & Sistem Bakımı",
-    "skills.hwDesc":
-      "PC donanım kurulumu, bileşen arıza tespiti, performans optimizasyonu ve teknik servis süreçleri",
+    "skills.hwSub": "PC kurulumu, arıza tespiti ve teknik destek",
 
-    "projects.eyebrow": "03 / PROJELER",
+    "projects.eyebrow": "02 · PROJELER",
     "projects.title": "Öne Çıkan Projeler",
     "projects.desc":
-      "Gerçek zamanlı web platformlarından oyun sunucu eklentilerine ve 3D çok oyunculu projelere kadar geliştirdiğim çalışmalar.",
+      "Gerçek zamanlı çok oyunculu web uygulamaları, özel Java sunucu eklentileri ve 3D oyun projeleri.",
     "projects.p1Badge": "Canlı Web Uygulaması",
     "projects.p1Desc":
-      "Node.js, Express ve Socket.io ile geliştirilmiş, oda kodlu gerçek zamanlı çok oyunculu mini oyun platformu. Arkadaşlarınızla anında oda oluşturup tarayıcı üzerinden düşük gecikmeli mini oyunlar oynayabilirsiniz.",
-    "projects.p1Tag": "Oda Kodlu Çok Oyunculu",
+      "Node.js, Express ve Socket.io ile geliştirilmiş, oda kodlu gerçek zamanlı çok oyunculu mini oyun platformu. Tarayıcı üzerinden anında oda kurup arkadaşlarınızla düşük gecikmeli oyunlar oynayın.",
     "projects.p1Cta": "Canlı Oyna",
     "projects.sourceCode": "Kaynak Kod",
-    "projects.p2Badge": "Java Sunucu Eklentileri",
-    "projects.p2Title": "TudyProjects – Özel Minecraft Java Eklentileri",
+    "projects.p2Badge": "Minecraft Java Eklentileri",
+    "projects.p2Title": "TudyProjects – Özel Minecraft Eklentileri",
     "projects.p2Desc":
-      "Paper API ve SQLite veritabanı kullanılarak geliştirilen modüler sunucu eklentileri (ev/arkadaşlık sistemleri, özel arayüzler). Yüksek performanslı veri kalıcılığı ve kullanıcı dostu envanter menüleriyle sunucu deneyimini zenginleştirir.",
-    "projects.p2Tag": "Özel Arayüz (GUI)",
+      "Paper API ve SQLite veritabanı kullanılarak geliştirilen modüler sunucu eklentileri: ev ve arkadaşlık sistemleri ile özel envanter arayüzleri.",
     "projects.viewGithub": "GitHub'da İncele",
     "projects.p3Badge": "Geliştirme Aşamasında",
     "projects.p3Title": "3D Multiplayer Parti Oyunu",
     "projects.p3Desc":
-      "Godot Engine ile geliştirilen, 3D lobi, rol mekanikleri ve mini oyunlar içeren birinci şahıs çok oyunculu oyun projesi. Akıcı ağ senkronizasyonu ve dinamik parti turu sistemi üzerine inşa edilmektedir.",
-    "projects.p3Tag": "Rol & Mini Oyunlar",
+      "Godot Engine ile geliştirilen, 3D lobi, rol mekanikleri ve mini oyunlar içeren birinci şahıs çok oyunculu oyun projesi.",
     "projects.p3Status": "Aktif geliştirme · Yakında",
 
-    "exp.eyebrow": "04 / İŞ DENEYİMİ",
-    "exp.title": "Kariyer Zaman Çizelgesi",
-    "exp.desc":
-      "Donanım teknik desteğinden uluslararası misafir operasyonlarına ve yapay zeka destekli yazılım geliştirmeye uzanan yolculuğum.",
-    "exp.e1Org": "Bağımsız / Proje Bazlı Geliştirme",
+    "exp.eyebrow": "03 · DENEYİM & EĞİTİM",
+    "exp.title": "İş Deneyimi & Eğitim",
+    "exp.workHeading": "İş Deneyimi",
+    "exp.e1Org": "Bağımsız Geliştirme",
     "exp.e1Date": "Güncel",
     "exp.e1Desc":
-      "Yapay zeka destekli yazılım, web ve oyun projeleri geliştirme. Modern AI araçları ile hızlı prototipleme, gerçek zamanlı web platformları (Node.js & Socket.io), Java sunucu eklentileri ve Godot Engine 3D projelerinin uçtan uca geliştirilmesi.",
+      "Yapay zeka destekli yazılım, gerçek zamanlı web uygulamaları ve oyun projeleri geliştirme.",
     "exp.e2Role": "Resepsiyonist",
-    "exp.e2Tag": "Operasyon & İletişim",
     "exp.e2Desc":
-      "Misafir ilişkileri, operasyon yönetimi ve İngilizce iletişim. Uluslararası misafirlerle aktif iletişim, giriş-çıkış süreçlerinin koordinasyonu ve yüksek tempolu ön büro operasyonlarının yönetimi.",
+      "Misafir ilişkileri, ön büro operasyon yönetimi ve uluslararası İngilizce iletişim.",
     "exp.e3Role": "Donanım Teknisyeni",
-    "exp.e3Tag": "Donanım & Teknik Destek",
     "exp.e3Desc":
-      "PC donanım kurulumu, arıza tespiti ve teknik destek. Masaüstü ve dizüstü sistemlerin toplanması, bileşen bazlı arıza analizi, bakım ve müşteri teknik destek süreçlerinin yürütülmesi.",
+      "PC donanım kurulumu, bileşen arıza tespiti ve müşteri teknik desteği.",
     "exp.e4Role": "Stajyer",
-    "exp.e4Tag": "Teknik Servis Stajı",
     "exp.e4Desc":
-      "Teknik servis ve donanım/yazılım destek süreçleri. İşletim sistemi kurulumu, donanım bakımı, yazılım sorun giderme ve servis iş akışlarında uygulamalı deneyim.",
+      "Teknik servis ve donanım/yazılım destek süreçlerinde uygulamalı deneyim.",
 
-    "edu.eyebrow": "05 / EĞİTİM",
-    "edu.title": "Eğitim Geçmişi",
+    "edu.heading": "Eğitim",
     "edu.school": "Isparta Uygulamalı Bilimler Üniversitesi",
     "edu.degree": "Bilgisayar Programcılığı",
     "edu.desc":
-      "Algoritma tasarımı, nesne yönelimli programlama, web teknolojileri, veritabanı yönetimi ve modern yazılım mühendisliği temelleri üzerine uygulamalı ön lisans eğitimi.",
-    "edu.tag1": "Algoritmalar & Veri Yapıları",
-    "edu.tag2": "Web Programlama",
-    "edu.tag3": "Nesne Yönelimli Programlama",
-    "edu.tag4": "Veritabanı Sistemleri",
+      "Algoritma ve veri yapıları, nesne yönelimli programlama, web teknolojileri ve veritabanı sistemleri odaklı ön lisans eğitimi.",
 
-    "contact.eyebrow": "06 / İLETİŞİM",
-    "contact.title": "Benimle İletişime Geçin",
+    "contact.eyebrow": "04 · İLETİŞİM",
+    "contact.title": "İletişime Geçin",
     "contact.desc":
-      "Yeni projeler, iş birlikleri veya yazılım fırsatları için aşağıdaki kanallardan ulaşabilirsiniz.",
-    "contact.githubSub": "Projeler & açık kaynak çalışmalar",
-    "contact.linkedinSub": "Profesyonel ağ & kariyer profili",
+      "Yeni projeler veya iş birlikleri için bana aşağıdaki kanallardan ulaşabilirsiniz.",
     "contact.emailLabel": "E-posta",
-    "contact.emailSub": "Doğrudan mesaj gönderin",
     "contact.copy": "Kopyala",
     "contact.copied": "E-posta adresi kopyalandı!",
 
@@ -163,135 +125,100 @@ const I18N = {
   en: {
     pageTitle: "Ekin Yıldız — AI Developer & Computer Programmer",
     pageDescription:
-      "Ekin Yıldız — AI Developer & Computer Programmer. Portfolio and interactive CV focused on AI-assisted software engineering, real-time web applications, game development, and systems.",
+      "Ekin Yıldız — AI Developer & Computer Programmer. Portfolio focused on AI-assisted software engineering, real-time web applications, game development, and systems.",
+    themeToggleLabel: "Switch Dark / Light Theme",
+    menuToggleLabel: "Open menu",
+
     "nav.about": "About",
-    "nav.skills": "Skills",
     "nav.projects": "Projects",
     "nav.experience": "Experience",
-    "nav.education": "Education",
     "nav.contact": "Contact",
-    "nav.gamingBtn": "My Games / Tudy Gaming Hub",
+    "nav.gamingBtn": "Tudy Gaming Hub",
 
-    "hero.status": "Interactive Portfolio & CV · Open to Opportunities",
+    "hero.status": "Open to new projects & collaborations",
     "hero.role": "AI Developer & Computer Programmer",
     "hero.summary":
-      "Developer focused on AI-assisted software engineering, real-time multiplayer web applications, game mechanics, and systems architecture. Turning ideas into fast, scalable, and interactive digital experiences.",
+      "Building AI-assisted software, real-time multiplayer web apps, game mechanics, and reliable system architectures.",
     "hero.ctaProjects": "Explore Projects",
     "hero.ctaGaming": "Play on Tudy Gaming Hub",
-    "hero.ctaPrint": "Print CV / PDF",
-    "hero.stat1": "Software Development",
-    "hero.stat2": "Web & Multiplayer",
-    "hero.stat3": "Upper Intermediate",
 
     "card.roleKey": "Role",
     "card.roleVal": "AI Developer",
     "card.eduKey": "Education",
-    "card.eduVal": "ISUBU · Computer Prog.",
+    "card.eduVal": "ISUBU · Computer Programming",
     "card.langKey": "Languages",
-    "card.langVal": "Turkish · English (B2)",
-    "card.focusKey": "Focus",
-    "card.focusVal": "AI · Web · Games · Systems",
+    "card.langVal": "English (B2) · Turkish",
     "card.contactBtn": "Contact",
 
-    "about.eyebrow": "01 / ABOUT",
-    "about.title": "About Me & Language Proficiency",
-    "about.bioTitle": "Software, Games & Systems-Driven Mindset",
-    "about.bioP1":
-      "As a Computer Programming student at Isparta University of Applied Sciences and an AI Developer, I integrate modern AI tools into end-to-end software development workflows. I build real-time multiplayer web apps, custom Java server plugins, and 3D game systems in Godot Engine.",
-    "about.bioP2":
-      "My hands-on background in PC hardware diagnostics gives me a strong foundation in how systems operate under the hood, while front-office experience in international hospitality sharpened my communication, problem-solving, and team coordination skills.",
+    "about.eyebrow": "01 · ABOUT",
+    "about.title": "About & Skills",
+    "about.bioTitle": "Software, Games & Systems-Driven Engineering",
+    "about.bioText":
+      "As a Computer Programming student at Isparta University of Applied Sciences and an AI Developer, I build fast and scalable products powered by modern AI workflows. My hardware technician background grounds how I understand systems, while international hospitality experience sharpened my communication and problem-solving skills.",
     "about.langTitle": "Languages",
-    "about.langSubtitle": "Active spoken & written communication",
     "about.enName": "English",
     "about.enNote":
-      "Comfortable with technical documentation, global developer communities, and international guest communication.",
-    "about.trName": "Turkish",
-    "about.trLevel": "Native",
+      "Active use across technical documentation, developer communities, and international communication.",
 
-    "skills.eyebrow": "02 / SKILLS",
-    "skills.title": "Technical Skills & Stack",
-    "skills.desc":
-      "Core technologies and workflows I actively use across AI-assisted software, real-time web, game engines, and hardware systems.",
+    "skills.heading": "Technical Skills",
     "skills.aiTitle": "AI Tools & AI-Assisted Development",
-    "skills.aiDesc":
-      "Prompt engineering, modern AI workflows, rapid prototyping, and intelligent code automation",
-    "skills.javaDesc":
-      "Object-oriented programming, Paper API, and modular server plugin architecture",
-    "skills.nodeDesc":
-      "Express servers, WebSocket communication protocols, and room-based real-time systems",
-    "skills.webDesc":
-      "Modern responsive interfaces, interactive UI craft, and performance-focused frontend",
-    "skills.godotDesc":
-      "3D first-person mechanics, multiplayer lobby architecture, and mini-game systems",
-    "skills.sqlDesc":
-      "Relational schema design, persistent player data storage, and lightweight embedded databases",
+    "skills.aiSub": "AI workflows & rapid prototyping",
+    "skills.javaSub": "Paper API & modular plugins",
+    "skills.nodeSub": "Express & real-time servers",
+    "skills.webSub": "Responsive & modern interfaces",
+    "skills.godotSub": "3D FPS & multiplayer mechanics",
+    "skills.sqlSub": "Relational & embedded storage",
     "skills.hwTitle": "Hardware & System Maintenance",
-    "skills.hwDesc":
-      "PC assembly, component-level diagnostics, performance tuning, and technical support workflows",
+    "skills.hwSub": "PC builds, diagnostics & tech support",
 
-    "projects.eyebrow": "03 / PROJECTS",
+    "projects.eyebrow": "02 · PROJECTS",
     "projects.title": "Featured Projects",
     "projects.desc":
-      "Selected work spanning real-time web gaming platforms, modular Java server plugins, and 3D multiplayer games.",
+      "Real-time multiplayer web apps, custom Java server plugins, and 3D game development projects.",
     "projects.p1Badge": "Live Web Application",
     "projects.p1Desc":
-      "A room-code-based real-time multiplayer mini-game platform built with Node.js, Express, and Socket.io. Create an instant room with friends and play low-latency browser mini-games together.",
-    "projects.p1Tag": "Room-Code Multiplayer",
+      "A room-code-based real-time multiplayer mini-game platform built with Node.js, Express, and Socket.io. Spin up a room in seconds and play low-latency browser mini-games with friends.",
     "projects.p1Cta": "Play Live",
     "projects.sourceCode": "Source Code",
-    "projects.p2Badge": "Java Server Plugins",
-    "projects.p2Title": "TudyProjects – Custom Minecraft Java Plugins",
+    "projects.p2Badge": "Minecraft Java Plugins",
+    "projects.p2Title": "TudyProjects – Custom Minecraft Plugins",
     "projects.p2Desc":
-      "Modular server plugins developed using Paper API and SQLite database, including home/friend systems and custom GUI interfaces built for responsive player progression and reliability.",
-    "projects.p2Tag": "Custom GUI",
+      "Modular server plugins built with Paper API and SQLite database, featuring home/friend systems and custom inventory GUIs.",
     "projects.viewGithub": "View on GitHub",
     "projects.p3Badge": "In Development",
     "projects.p3Title": "3D Multiplayer Party Game",
     "projects.p3Desc":
-      "A first-person multiplayer game built with Godot Engine featuring a 3D lobby, role-based mechanics, and fast-paced mini-games powered by smooth network synchronization.",
-    "projects.p3Tag": "Roles & Mini-Games",
+      "A first-person multiplayer game built with Godot Engine featuring a 3D lobby, role mechanics, and mini-games.",
     "projects.p3Status": "Active development · Coming soon",
 
-    "exp.eyebrow": "04 / EXPERIENCE",
-    "exp.title": "Career Timeline",
-    "exp.desc":
-      "My path from PC hardware diagnostics and international hospitality operations to AI-assisted software and game development.",
-    "exp.e1Org": "Independent / Project-Based Development",
+    "exp.eyebrow": "03 · EXPERIENCE & EDUCATION",
+    "exp.title": "Work Experience & Education",
+    "exp.workHeading": "Work Experience",
+    "exp.e1Org": "Independent Development",
     "exp.e1Date": "Present",
     "exp.e1Desc":
-      "Developing AI-assisted software, web, and game projects. Rapid prototyping with modern AI tools and building real-time web apps (Node.js & Socket.io), custom Java server plugins, and 3D Godot Engine experiences.",
+      "Developing AI-assisted software, real-time web applications, and interactive game projects.",
     "exp.e2Role": "Receptionist",
-    "exp.e2Tag": "Operations & Guest Relations",
     "exp.e2Desc":
-      "Guest relations, front-office operations management, and English communication. Coordinating check-in/out operations, resolving guest inquiries, and communicating daily with international travelers.",
+      "Guest relations, front-office operations management, and daily international English communication.",
     "exp.e3Role": "Hardware Technician",
-    "exp.e3Tag": "Hardware & Technical Support",
     "exp.e3Desc":
-      "PC hardware installation, fault diagnostics, and technical support. Building custom desktop/laptop setups, troubleshooting component issues, and delivering hands-on customer support.",
+      "PC hardware assembly, component-level diagnostics, and hands-on customer support.",
     "exp.e4Role": "Intern",
-    "exp.e4Tag": "Technical Service Internship",
     "exp.e4Desc":
-      "Technical service and hardware/software support processes. Practical experience with OS deployment, preventive maintenance, software troubleshooting, and repair workflows.",
+      "Practical technical service experience across hardware and software support workflows.",
 
-    "edu.eyebrow": "05 / EDUCATION",
-    "edu.title": "Education",
+    "edu.heading": "Education",
     "edu.school": "Isparta University of Applied Sciences",
     "edu.degree": "Computer Programming",
     "edu.desc":
-      "Applied associate degree focused on algorithm design, object-oriented programming, web technologies, relational databases, and core software engineering.",
-    "edu.tag1": "Algorithms & Data Structures",
-    "edu.tag2": "Web Programming",
-    "edu.tag3": "Object-Oriented Programming",
-    "edu.tag4": "Database Systems",
+      "Associate degree focused on algorithms & data structures, object-oriented programming, web technologies, and database systems.",
 
-    "contact.eyebrow": "06 / CONTACT",
+    "contact.eyebrow": "04 · CONTACT",
     "contact.title": "Get In Touch",
     "contact.desc":
-      "Feel free to reach out for collaborations, new projects, or developer opportunities.",
-    "contact.githubSub": "Projects & open-source repositories",
-    "contact.linkedinSub": "Professional network & career profile",
+      "Feel free to reach out through any of the channels below for projects or collaborations.",
     "contact.emailLabel": "Email",
-    "contact.emailSub": "Send a direct message",
     "contact.copy": "Copy",
     "contact.copied": "Email address copied!",
 
@@ -305,8 +232,9 @@ const I18N = {
    ========================================================================== */
 (function initPortfolio() {
   let currentLang = "tr";
+  let currentTheme = "dark";
 
-  // 1. Apply centralized SITE_CONFIG links & text
+  // 1. Centralized SITE_CONFIG link & text sync
   function applySiteConfig() {
     const configLinks = {
       tudyGamingHub: SITE_CONFIG.tudyGamingHub,
@@ -317,12 +245,8 @@ const I18N = {
 
     document.querySelectorAll("[data-config-link]").forEach((el) => {
       const key = el.getAttribute("data-config-link");
-      const url = configLinks[key];
-      if (!url) return;
-      // Only overwrite if user updated SITE_CONFIG or element still uses placeholder
-      const currentHref = el.getAttribute("href") || "";
-      if (url !== "[RENDER_LINKIN]" || currentHref === "" || currentHref === "[RENDER_LINKIN]") {
-        el.setAttribute("href", url);
+      if (configLinks[key]) {
+        el.setAttribute("href", configLinks[key]);
       }
     });
 
@@ -334,7 +258,48 @@ const I18N = {
     });
   }
 
-  // 2. Language Switcher (Default: TR)
+  // 2. Dark / Light Theme Switcher (Default: Dark)
+  function setTheme(theme) {
+    const normalized = theme === "light" ? "light" : "dark";
+    currentTheme = normalized;
+    document.documentElement.setAttribute("data-theme", normalized);
+
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) {
+      metaTheme.setAttribute("content", normalized === "light" ? "#f6f8fc" : "#070b14");
+    }
+
+    const toggle = document.getElementById("themeToggle");
+    if (toggle) {
+      toggle.setAttribute("aria-pressed", String(normalized === "light"));
+    }
+
+    try {
+      localStorage.setItem("ekin_portfolio_theme", normalized);
+    } catch (_) {
+      // Ignore storage restrictions
+    }
+  }
+
+  function initTheme() {
+    let saved = "dark";
+    try {
+      const stored = localStorage.getItem("ekin_portfolio_theme");
+      if (stored === "light" || stored === "dark") saved = stored;
+    } catch (_) {
+      saved = "dark";
+    }
+    setTheme(saved);
+
+    const themeToggle = document.getElementById("themeToggle");
+    if (themeToggle) {
+      themeToggle.addEventListener("click", () => {
+        setTheme(currentTheme === "dark" ? "light" : "dark");
+      });
+    }
+  }
+
+  // 3. Language Switcher (Default: TR)
   function setLanguage(lang) {
     if (!I18N[lang]) return;
     currentLang = lang;
@@ -345,6 +310,17 @@ const I18N = {
 
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.setAttribute("content", dict.pageDescription);
+
+    const themeToggle = document.getElementById("themeToggle");
+    if (themeToggle) {
+      themeToggle.setAttribute("aria-label", dict.themeToggleLabel);
+      themeToggle.setAttribute("title", dict.themeToggleLabel);
+    }
+
+    const menuToggle = document.getElementById("menuToggle");
+    if (menuToggle) {
+      menuToggle.setAttribute("aria-label", dict.menuToggleLabel);
+    }
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
@@ -382,7 +358,7 @@ const I18N = {
     }
   }
 
-  // 3. Mobile Navigation Drawer
+  // 4. Mobile Navigation Drawer
   function initMobileMenu() {
     const toggle = document.getElementById("menuToggle");
     const menu = document.getElementById("mobileMenu");
@@ -404,11 +380,11 @@ const I18N = {
     });
 
     window.addEventListener("resize", () => {
-      if (window.innerWidth > 1140) closeMenu();
+      if (window.innerWidth > 1024) closeMenu();
     });
   }
 
-  // 4. Scroll Progress & Header Elevation & Active Nav Spy
+  // 5. Scroll Progress, Header State & Active Nav Spy
   function initScrollTracking() {
     const progressBar = document.getElementById("scrollProgress");
     const header = document.getElementById("siteHeader");
@@ -444,7 +420,7 @@ const I18N = {
     }
   }
 
-  // 5. Scroll Reveal Animations
+  // 6. Scroll Reveal Animations
   function initRevealAnimations() {
     const items = document.querySelectorAll(".reveal");
     if (!("IntersectionObserver" in window)) {
@@ -467,7 +443,7 @@ const I18N = {
     items.forEach((el) => observer.observe(el));
   }
 
-  // 6. Subtle Cursor Spotlight Effect on Glass Cards
+  // 7. Subtle Cursor Spotlight on Glass Cards
   function initSpotlightCards() {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
@@ -480,7 +456,7 @@ const I18N = {
     });
   }
 
-  // 7. Copy Email & Print CV Actions
+  // 8. Copy Email & Current Year
   let toastTimer = null;
   function showToast(message) {
     const toast = document.getElementById("toast");
@@ -502,7 +478,6 @@ const I18N = {
           await navigator.clipboard.writeText(email);
           showToast(I18N[currentLang]["contact.copied"]);
         } catch (_) {
-          // Fallback copy
           const input = document.createElement("input");
           input.value = email;
           document.body.appendChild(input);
@@ -514,11 +489,6 @@ const I18N = {
       });
     }
 
-    const printBtn = document.getElementById("printCvBtn");
-    if (printBtn) {
-      printBtn.addEventListener("click", () => window.print());
-    }
-
     const yearEl = document.getElementById("currentYear");
     if (yearEl) {
       yearEl.textContent = String(new Date().getFullYear());
@@ -526,6 +496,7 @@ const I18N = {
   }
 
   applySiteConfig();
+  initTheme();
   initLanguage();
   initMobileMenu();
   initScrollTracking();
